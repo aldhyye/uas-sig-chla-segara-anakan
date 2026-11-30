@@ -4,7 +4,7 @@ UAS Sistem Informasi Geografi, Opsi B (Ecological Layer), Universitas Muhammadiy
 
 Proyek ini memperkirakan klorofil-a (Chl-a) di perairan Segara Anakan dari citra Sentinel-2 di Google Earth Engine (GEE), membandingkan musim hujan dengan musim kemarau, menguji hubungannya dengan curah hujan CHIRPS, dan menyusun zona prioritas pemantauan.
 
-Tim: Aldhi Syahrul Syabani, Relita Anindya, Maulida Fakhriza, Alwi A.
+Tim: Aldhi Syahrul Syabani, Relita Anindya Maulida, Fakhriza Alwi
 
 ## Isi repositori
 
