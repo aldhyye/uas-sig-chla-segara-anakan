@@ -15,7 +15,7 @@ Tim: Aldhi Syahrul Syabani, Relita Anindya, Maulida Fakhriza, Alwi A.
 | `statistik_musiman.csv` | Statistik zonal per musim dan zona |
 | `chla_bulanan_laguna_2023_2025.csv` | Rerata Chl-a bulanan zona laguna dan jumlah scene |
 | `chla_hujan_bulanan.csv` | Chl-a bulanan dan curah hujan CHIRPS |
-| `zona_kesesuaian_statistik.csv` | Luas tiap kelas zonasi relatif |
+| `zona_potensi_chla_statistik.csv` | Luas tiap kelas zonasi relatif |
 | `peta_chla_musiman_v2.png` | Peta Chl-a musim hujan dan kemarau |
 | `grafik_chla_bulanan_v2.png` | Grafik Chl-a bulanan |
 | `grafik_hujan_chla.png` | Curah hujan dan Chl-a bulanan |
