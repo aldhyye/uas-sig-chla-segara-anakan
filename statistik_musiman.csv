@@ -1,5 +1,5 @@
 zona,musim,scene,count,mean,median,p10,p90
-Seluruh area,Hujan,51,601373,17.57,18.12,12.88,20.87
-Seluruh area,Kemarau,87,590269,13.97,14.11,11.88,15.62
-Zona laguna,Hujan,51,436816,17.47,17.88,12.62,21.12
-Zona laguna,Kemarau,87,428542,13.78,13.86,11.88,15.37
+Seluruh area,Hujan,26,469961,15.81,15.63,10.37,20.37
+Seluruh area,Kemarau,45,446117,13.44,13.62,10.63,15.62
+Zona laguna,Hujan,26,55407,13.49,11.37,8.63,21.13
+Zona laguna,Kemarau,45,49724,12.93,11.87,9.38,17.12
